@@ -35,6 +35,31 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 21. [Project layout](#21-project-layout)
 
 ---
+
+
+![Admin Analytics](ui/overview/admin%28anaytics%20page%29.png)
+
+![Admin Feedback](ui/overview/admin%28answers%20feedback%20counting%29.png)
+
+![Course Creation](ui/overview/admin%28course%20creation%29.png)
+
+![Knowledge Uploading](ui/overview/admin%28knowledge%20uploading%20page%29.png)
+
+![Admin Profile Settings](ui/overview/admin%28profile%20sitting%29.png)
+
+![Create Account](ui/overview/create%20account%20page.png)
+
+![Forgot Email](ui/overview/forgot%20email.png)
+
+![Login Page](ui/overview/login%20page.png)
+
+![Learning Progress](ui/overview/progress%20page.png)
+
+![Student Dashboard](ui/overview/user%20page.png)
+
+![Student Light Mode](ui/overview/user%20pages%20during%20bright%20mode.png)
+
+![Student Profile](ui/overview/user%20sitting.png)
 ## Screenshots
 
 ### Sign in, registration and password reset
