@@ -41,50 +41,24 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 | Log in | Create account | Forgot password (OTP by e-mail) |
 |---|---|---|
-| <img src="ui/overview/login_page.png" alt="Log in screen" width="300"> | <img src="ui/overview/create_account_page.png" alt="Create account screen" width="300"> | <img src="ui/overview/forgot_email.png" alt="Forgot password: enter the OTP and a new password" width="300"> |
+| <img src="ui/overview/login%20page.png" alt="Log in screen" width="300"> | <img src="ui/overview/create%20account%20page.png" alt="Create account screen" width="300"> | <img src="ui/overview/forgot%20email.png" alt="Forgot password: enter the OTP and a new password" width="300"> |
 
 ### Student experience
 
 **Workspace.** Agent answer with expandable activity, copy, like or dislike, and regenerate.
 
-![Admin Analytics](ui/overview/admin%28anaytics%20page%29.png)
-
-![Admin Feedback](ui/overview/admin%28answers%20feedback%20counting%29.png)
-
-![Course Creation](ui/overview/admin%28course%20creation%29.png)
-
-![Knowledge Uploading](ui/overview/admin%28knowledge%20uploading%20page%29.png)
-
-![Admin Profile Settings](ui/overview/admin%28profile%20sitting%29.png)
-
-![Create Account](ui/overview/create%20account%20page.png)
-
-![Forgot Email](ui/overview/forgot%20email.png)
-
-![Login Page](ui/overview/login%20page.png)
-
-![Learning Progress](ui/overview/progress%20page.png)
-
-![Student Dashboard](ui/overview/user%20page.png)
-
-![Student Light Mode](ui/overview/user%20pages%20during%20bright%20mode.png)
-
-![Student Profile](ui/overview/user%20sitting.png)
-
-![ASUT MSJ Assistant Preview](ui/user_page.png)
-
-![Workspace chat](ui/overview/user_page.png)
+![Workspace chat](ui/overview/user%20page.png)
 
 **Learning progress.** Recommendations and quiz charts built from real results.
 
 ![Learning progress].
-.(ui/overview/progress_page.png)
+.(ui/overview/progress%20page.png)
 
 **Settings and themes.** Profile photo and name. Light and dark themes are switched from the Streamlit menu.
 
 | Light theme with the theme menu | Dark theme |
 |---|---|
-| <img src="ui/overview/user_pages_during_bright_mode.png" alt="Settings in light theme" width="450"> | <img src="ui/overview/user_sitting.png" alt="Settings in dark theme" width="450"> |
+| <img src="ui/overview/user%20pages%20during%20bright%20mode.png" alt="Settings in light theme" width="450"> | <img src="ui/overview/user_sitting.png" alt="Settings in dark theme" width="450"> |
 
 ### Administrator experience
 
@@ -92,17 +66,17 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 | Knowledge base | Course creation |
 |---|---|
-| <img src="ui/overview/admin_knowledge_uploading_page_.png" alt="Admin documents" width="450"> | <img src="ui/overview/admin_course_creation_.png" alt="Admin courses" width="450"> |
+| <img src="ui/overview/ui/overview/admin%28knowledge%20uploading%20page%29.png" alt="Admin documents" width="450"> | <img src="ui/overview/admin_course_creation_.png" alt="Admin courses" width="450"> |
 
 **Analytics.** Likes and dislikes, questions per day, most used tools and knowledge gaps.
 
-![Answer feedback](ui/overview/admin_answers_feedback_counting_.png)
+![Answer feedback](ui/overview/ui/overview/admin%28answers%20feedback%20counting%29.png)
 
-![Usage, tools and knowledge gaps](ui/overview/admin_anaytics_page_.png)
+![Usage, tools and knowledge gaps](overview/admin%28anaytics%20page%29.png)
 
 **Admin profile.**
 
-![Admin profile settings](ui/overview/admin_profile_sitting_.png)
+![Admin profile settings](ui/overview/admin%28profile%20sitting%29.png)
 
 
 
