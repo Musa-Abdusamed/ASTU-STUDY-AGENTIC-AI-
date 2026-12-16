@@ -46,8 +46,9 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 ### Student experience
 
 **Workspace.** Agent answer with expandable activity, copy, like or dislike, and regenerate.
+![ASUT MSJ Assistant Preview](ui/user_page.png)
 
-![Workspace chat](ui/overview/user%page.png)
+![Workspace chat](ui/overview/user_page.png)
 
 **Learning progress.** Recommendations and quiz charts built from real results.
 
