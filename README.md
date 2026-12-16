@@ -51,7 +51,8 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 **Learning progress.** Recommendations and quiz charts built from real results.
 
-![Learning progress](ui/overview/progress_page.png)
+![Learning progress].
+.(ui/overview/progress_page.png)
 
 **Settings and themes.** Profile photo and name. Light and dark themes are switched from the Streamlit menu.
 
