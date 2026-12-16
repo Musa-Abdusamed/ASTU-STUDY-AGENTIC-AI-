@@ -36,30 +36,6 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 ---
 
-
-![Admin Analytics](ui/overview/admin%28anaytics%20page%29.png)
-
-![Admin Feedback](ui/overview/admin%28answers%20feedback%20counting%29.png)
-
-![Course Creation](ui/overview/admin%28course%20creation%29.png)
-
-![Knowledge Uploading](ui/overview/admin%28knowledge%20uploading%20page%29.png)
-
-![Admin Profile Settings](ui/overview/admin%28profile%20sitting%29.png)
-
-![Create Account](ui/overview/create%20account%20page.png)
-
-![Forgot Email](ui/overview/forgot%20email.png)
-
-![Login Page](ui/overview/login%20page.png)
-
-![Learning Progress](ui/overview/progress%20page.png)
-
-![Student Dashboard](ui/overview/user%20page.png)
-
-![Student Light Mode](ui/overview/user%20pages%20during%20bright%20mode.png)
-
-![Student Profile](ui/overview/user%20sitting.png)
 ## Screenshots
 
 ### Sign in, registration and password reset
@@ -76,14 +52,13 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 **Learning progress.** Recommendations and quiz charts built from real results.
 
-![Learning progress].
-.(ui/overview/progress%20page.png)
+![Learning progress](ui/overview/progress%20page.png)
 
 **Settings and themes.** Profile photo and name. Light and dark themes are switched from the Streamlit menu.
 
 | Light theme with the theme menu | Dark theme |
 |---|---|
-| <img src="ui/overview/user%20pages%20during%20bright%20mode.png" alt="Settings in light theme" width="450"> | <img src="ui/overview/user_sitting.png" alt="Settings in dark theme" width="450"> |
+| <img src="ui/overview/user%20pages%20during%20bright%20mode.png" alt="Settings in light theme" width="450"> | <img src="ui/overview/user%20sitting.png" alt="Settings in dark theme" width="450"> |
 
 ### Administrator experience
 
@@ -91,13 +66,13 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 | Knowledge base | Course creation |
 |---|---|
-| <img src="ui/overview/ui/overview/admin%28knowledge%20uploading%20page%29.png" alt="Admin documents" width="450"> | <img src="ui/overview/admin_course_creation_.png" alt="Admin courses" width="450"> |
+| <img src="ui/overview/admin%28knowledge%20uploading%20page%29.png" alt="Admin documents" width="450"> | <img src="ui/overview/admin%28course%20creation%29.png" alt="Admin courses" width="450"> |
 
 **Analytics.** Likes and dislikes, questions per day, most used tools and knowledge gaps.
 
-![Answer feedback](ui/overview/ui/overview/admin%28answers%20feedback%20counting%29.png)
+![Answer feedback](ui/overview/admin%28answers%20feedback%20counting%29.png)
 
-![Usage, tools and knowledge gaps](overview/admin%28anaytics%20page%29.png)
+![Usage, tools and knowledge gaps](ui/overview/admin%28anaytics%20page%29.png)
 
 **Admin profile.**
 
