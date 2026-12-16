@@ -1,0 +1,25 @@
+[server]
+maxUploadSize = 50
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+# Two complete palettes. Users switch with the built-in menu: Settings > Choose app theme.
+[theme.light]
+primaryColor = "#1F3A93"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5FB"
+textColor = "#0F172A"
+linkColor = "#3B5BDB"
+borderColor = "#D9E1EF"
+baseRadius = "0.6rem"
+
+[theme.dark]
+primaryColor = "#8EA6FF"
+backgroundColor = "#0D1326"
+secondaryBackgroundColor = "#151D36"
+textColor = "#E5E9F5"
+linkColor = "#9DB4FF"
+borderColor = "#2A3558"
+baseRadius = "0.6rem"
