@@ -47,7 +47,7 @@ tracks their progress; and exports notes as PDF. Every answer carries citations.
 
 **Workspace.** Agent answer with expandable activity, copy, like or dislike, and regenerate.
 
-![Workspace chat](main/ui/overview/user_page.png)
+![Workspace chat](main/ui/overview/user%page.png)
 
 **Learning progress.** Recommendations and quiz charts built from real results.
 
